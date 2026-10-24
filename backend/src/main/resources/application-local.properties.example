@@ -1,0 +1,8 @@
+spring.datasource.username=root
+spring.datasource.password=YOUR_MYSQL_PASSWORD
+
+jwt.secret=replace-with-a-long-random-text-of-at-least-32-characters
+jwt.expiration-ms=86400000
+
+app.admin.email=admin@placementcrm.com
+app.admin.password=ChangeMe@123

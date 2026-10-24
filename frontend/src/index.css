@@ -1,0 +1,101 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f3f5f9;
+  color: #1f2937;
+}
+
+.page { max-width: 1000px; margin: 30px auto; padding: 0 16px; }
+
+.card {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 24px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.auth-page { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 16px; }
+.auth-card { width: 100%; max-width: 400px; }
+.auth-card h2 { margin: 0 0 4px; }
+
+label { display: block; margin: 14px 0 6px; font-size: 14px; font-weight: bold; }
+
+input, select, textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+button {
+  margin-top: 18px;
+  padding: 10px 16px;
+  background: #1f3a5f;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+}
+button:disabled { opacity: 0.6; cursor: not-allowed; }
+
+.muted { color: #6b7280; font-size: 14px; }
+.alert { padding: 10px; border-radius: 6px; margin: 12px 0; font-size: 14px; }
+.alert.error { background: #fee2e2; color: #991b1b; }
+.alert.success { background: #dcfce7; color: #166534; }
+.navbar { display: flex; align-items: center; gap: 24px; padding: 12px 24px; background: #1f3a5f; color: #ffffff; flex-wrap: wrap; }
+.navbar .brand { font-weight: bold; font-size: 18px; }
+.nav-links { display: flex; gap: 12px; flex: 1; flex-wrap: wrap; }
+.nav-links a { color: #cbd5e1; text-decoration: none; padding: 4px 10px; border-radius: 4px; }
+.nav-links a.active { background: #2f5282; color: #ffffff; }
+.nav-user { display: flex; align-items: center; gap: 12px; }
+
+button.small { margin: 0; padding: 6px 12px; }
+button.secondary { background: #64748b; }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+.form-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 0 16px; }
+.section { margin-top: 20px; }
+.big { font-size: 28px; font-weight: bold; margin: 8px 0; }
+
+.progress { height: 12px; background: #e2e8f0; border-radius: 6px; overflow: hidden; margin: 10px 0; }
+.progress-fill { height: 100%; background: #16a34a; }
+
+.badge { display: inline-block; padding: 4px 10px; border-radius: 12px; font-size: 12px; font-weight: bold; background: #e2e8f0; }
+.badge-APPROVED, .badge-SELECTED, .badge-OPEN { background: #dcfce7; color: #166534; }
+.badge-PENDING, .badge-APPLIED, .badge-DRAFT { background: #fef9c3; color: #854d0e; }
+.badge-REJECTED, .badge-CLOSED { background: #fee2e2; color: #991b1b; }
+.badge-SHORTLISTED { background: #dbeafe; color: #1e40af; }
+
+a { color: #1f3a5f; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 10px; border-bottom: 1px solid #e2e8f0; font-size: 14px; }
+th { background: #f1f5f9; }
+
+.filters { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; align-items: end; }
+.filters label { margin-top: 0; }
+.filters button { margin-top: 0; }
+
+.job-card { margin-top: 16px; }
+.job-card h3 { margin: 0 0 4px; }
+.row-between { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+
+.note { padding: 12px; border-radius: 6px; margin-top: 10px; display: flex; justify-content: space-between; gap: 12px; align-items: center; }
+.note-unread { background: #eff6ff; border-left: 4px solid #1f3a5f; }
+
+.tabs { display: flex; gap: 8px; margin: 16px 0; flex-wrap: wrap; }
+.tab { margin: 0; background: #e2e8f0; color: #1f2937; }
+.tab.active-tab { background: #1f3a5f; color: #ffffff; }
+.actions { display: flex; gap: 8px; }
+.actions button { margin: 0; padding: 6px 12px; }
+button.danger { background: #b91c1c; }
+button.success { background: #15803d; }
+
+.link-button { display: inline-block; padding: 8px 14px; background: #1f3a5f; color: #ffffff; border-radius: 6px; text-decoration: none; font-size: 14px; }
+.small-link { padding: 6px 12px; }
+.actions.wrap { flex-wrap: wrap; }
+select.inline { width: auto; padding: 6px; }
+td { vertical-align: top; }
